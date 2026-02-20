@@ -1,0 +1,33 @@
+<iframe
+  srcdoc='
+  <!DOCTYPE html>
+  <html>
+  <head>
+    <script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+    <script>
+      mermaid.initialize({ startOnLoad: true, theme: "default" });
+    </script>
+    <style>
+      body { margin:0; background:#ffffff; font-family:Arial, sans-serif; }
+    </style>
+  </head>
+  <body>
+    <div class="mermaid">
+      flowchart TD
+
+      A[1. Referential<br/>Site / Supplier / Article]
+      --> B[2. Merchandising<br/>Assortment / Pricing / Promotion]
+
+      B --> C[3. Store Operation<br/>Ordering / Receiving / Adjust / RTV]
+
+      C <--> D[4. Supply Chain<br/>Replenishment / Picking / Inventory]
+
+      C --> E[5. Finance<br/>Invoice Matching / Financial Update]
+      D --> E
+    </div>
+  </body>
+  </html>'
+  width="100%"
+  height="600"
+  style="border:1px solid #ddd; border-radius:8px;">
+</iframe>
